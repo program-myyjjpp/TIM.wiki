@@ -1,7 +1,7 @@
 ## 环境要求
 
 1. NGINX版本自定义。
-2. PHP / MYSQL 8.0。
+2. PHP / MYSQL 8.0 (编译效果更佳哦)。
 3. PHP扩展 FILEINFO OPCACHE SG11。
 4. 程序根目录的`lilith_com.sql`文件上传到`/www/backup/database`
 5. 程序根目录的`ixed.lin`文件替换到`/www/server/php/80/lib/php/extensions/no-debug-non-zts-20200930` 然后重启PHP环境
